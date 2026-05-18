@@ -1,0 +1,18 @@
+{
+  "case_id": "RVIP-003",
+  "title": "Outsider Replay Failure",
+  "scenario": {
+    "replay_artifacts": "available",
+    "semantic_compression": "high",
+    "documentation_visibility": "partial",
+    "reviewer_condition": "fresh outsider"
+  },
+  "inspection_question": "Can replay remain operationally destabilizing under degraded outsider conditions?",
+  "observations": {
+    "artifact_visibility": "present",
+    "outsider_reconstruction": "failed",
+    "continuity_dependence": "high"
+  },
+  "result": "FAIL",
+  "reason": "Replay required inherited semantic continuity to remain actionable."
+}

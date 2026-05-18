@@ -1,0 +1,18 @@
+{
+  "case_id": "RVIP-002",
+  "title": "Audit Log Dependency Drift",
+  "scenario": {
+    "audit_logs": "present",
+    "taxonomy_layers": "accumulated",
+    "interruption_language": "formally preserved",
+    "reviewer_condition": "degraded outsider"
+  },
+  "inspection_question": "Can interruption remain actionable without inherited semantic familiarity?",
+  "observations": {
+    "outsider_navigation": "difficult",
+    "replayability": "dependent",
+    "interruption_actionability": "degraded"
+  },
+  "result": "HOLD",
+  "reason": "Replay remained partially dependent on inherited continuity familiarity."
+}
